@@ -1,4 +1,4 @@
-package homeworks.employeemanagementsystem
+package homeworks.employeemanagementsystem;
 
 public class CompanyStorage {
     private Company[] companies = new Company[10];

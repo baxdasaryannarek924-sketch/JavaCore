@@ -158,7 +158,7 @@ public class EmployeeDemo {
         }
         try {
             employee.setSalary(newSalary);
-        } catch (InvalidSalaryException e) {
+        } catch (homeworks.employeemanagementsystem.exception.InvalidSalaryException e) {
             System.out.println();
             System.out.println(e.getMessage());
             System.out.println();
@@ -216,17 +216,7 @@ public class EmployeeDemo {
             return;
         }
 
-        try {
-            if (employee.getStatus() == EmployeeStatus.FIRED && newStatus == EmployeeStatus.FIRED) {
-                throw new EmployeeAlreadyFiredException("Error: Employee " + employeeID + " is already fired.");
-            }
-            employee.setStatus(newStatus);
-            System.out.println("Employee status successfully updated.");
-            System.out.println();
-        } catch (EmployeeAlreadyFiredException e) {
-            System.out.println(e.getMessage());
-            System.out.println();
-        }
+
     }
 
     private static void searchEmployeesByDepartment() {
@@ -427,7 +417,7 @@ public class EmployeeDemo {
         } catch (DuplicateEmployeeException e) {
             System.out.println(e.getMessage());
             System.out.println();
-        } catch (InvalidSalaryException e) {
+        } catch (homeworks.employeemanagementsystem.exception.InvalidSalaryException e) {
             System.out.println(e.getMessage());
             System.out.println();
         }

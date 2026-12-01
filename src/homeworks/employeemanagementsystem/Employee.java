@@ -17,7 +17,7 @@ public class Employee {
         this.surname = surname;
         this.employeeID = employeeID;
         if (salary <= 0) {
-            throw new InvalidSalaryException("Error: Salary must be greater than 0.");
+            throw new homeworks.employeemanagementsystem.exception.InvalidSalaryException("Error: Salary must be greater than 0.");
         }
         this.salary = salary;
         this.company = company;
@@ -60,7 +60,7 @@ public class Employee {
 
     public void setSalary(double salary) {
         if (salary <= 0) {
-            throw new InvalidSalaryException("Error: Salary must be greater than 0");
+            throw new homeworks.employeemanagementsystem.exception.InvalidSalaryException("Error: Salary must be greater than 0");
         }
         this.salary = salary;
     }
